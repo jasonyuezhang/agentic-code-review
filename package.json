@@ -1,0 +1,36 @@
+{
+  "name": "agentic-code-review",
+  "version": "1.0.0",
+  "description": "Automated code review using agentic-flow multi-agent system",
+  "main": "index.js",
+  "bin": {
+    "agentic-review": "./index.js"
+  },
+  "scripts": {
+    "start": "node index.js",
+    "review": "node index.js review",
+    "setup": "cp .env.example .env && echo 'Created .env file. Please fill in your API keys.'",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "code-review",
+    "ai",
+    "agentic",
+    "github",
+    "automation",
+    "claude",
+    "multi-agent"
+  ],
+  "author": "",
+  "license": "MIT",
+  "type": "commonjs",
+  "engines": {
+    "node": ">=18.0.0",
+    "npm": ">=8.0.0"
+  },
+  "dependencies": {
+    "@octokit/rest": "^22.0.1",
+    "agentic-flow": "^2.0.3",
+    "dotenv": "^17.2.3"
+  }
+}
